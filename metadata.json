@@ -1,0 +1,5 @@
+{
+  "name": "AgroFlow: AI Soil Fertility Advisor",
+  "description": "A comprehensive agricultural tool powered by Gemini that provides precise fertilizer recommendations and soil management tips based on Indian crop varieties and land measurements.",
+  "requestFramePermissions": []
+}
